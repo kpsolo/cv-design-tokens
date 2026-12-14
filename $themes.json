@@ -709,7 +709,6 @@
       "bg.other.bonus": "ef319a108570e61bbae7e959ba754dec94399a1a",
       "bg.overlay.1": "5e26068c63401f06d3557a247f88efa8ce4f6421",
       "bg.overlay.2": "7b33971967e133e4f364c74f1c0420e18530f74c",
-      "bg.overlay.3": "3cb3f473e9c44aeb287514a65c97e92355612e1b",
       "bg.overlay.4": "d9c9453af41f4be8502c74c966e8286ee65eb0fa",
       "bg.overlay.5": "d1fc6657bce0a8af4cbe8706b75529fa77ba5c63",
       "bg.overlay.7": "be868d9420665a9e76ec96bc019e4ef237a11a31",
@@ -1178,7 +1177,8 @@
       "calendar.content.secondary": "8b66ad7fb7754d06b1916e9c7a47950bd29b21b8",
       "calendar.content.tertiary": "8c7c332ea3934aa195310492e581fbeca0f4d02c",
       "calendar.content.additional": "4a29373007e168acbe3b4f491398280ccb4541ae",
-      "calendar.content.main": "29a52a6c9ed4785ee12d141503116ad615605922"
+      "calendar.content.main": "29a52a6c9ed4785ee12d141503116ad615605922",
+      "?": "3cb3f473e9c44aeb287514a65c97e92355612e1b"
     },
     "$figmaCollectionId": "VariableCollectionId:37310:275655",
     "$figmaModeId": "37310:0"
@@ -1908,7 +1908,6 @@
       "bg.other.bonus": "8a6878e227418fec4418b90508bb49a818cd8b7a",
       "bg.overlay.1": "e1c82204789625ac3dc3cf427509526d8b23eafd",
       "bg.overlay.2": "729436191c9f2edbb6bbebc7779842e1a6718bb3",
-      "bg.overlay.3": "1611f5ab4fd2826e3ee8c52afdcea401db1029ab",
       "bg.overlay.4": "cf8a54483b1d1ebc50475ad8ccc398d00aa4dbaa",
       "bg.overlay.5": "1d9681434ccece4839250ededf36976cf7df4796",
       "bg.overlay.7": "0d54ef9b6c559122a0fec72f02de56c2c96d8fa5",
@@ -2360,7 +2359,8 @@
       "calendar.content.tertiary": "91792199727abcb3803f73f1dc36f66670f55fd7",
       "calendar.content.additional": "4bc90d0a36daf75e71e8aaf405230ed46882af5c",
       "calendar.content.main": "6d90d1d859930f4b93cb8c3dbeb8162bd561b780",
-      "tech.bg": "24a2516f3391f2aefa2b3c1a0f76f3cbf9bf38ea"
+      "tech.bg": "24a2516f3391f2aefa2b3c1a0f76f3cbf9bf38ea",
+      "?": "1611f5ab4fd2826e3ee8c52afdcea401db1029ab"
     }
   },
   {
@@ -3098,7 +3098,6 @@
       "bg.other.categories-nav-additional": "7e9d330f25c55b4d7c2bd63113485de4421fb71f",
       "bg.overlay.1": "8ef0dc1a83620d6b0ea22b8cbf499568d8c7ae63",
       "bg.overlay.2": "5ac88f7367344cdc14631e46859962f3a0d27e2e",
-      "bg.overlay.3": "1b7edac41fd4a5ed48ff04159c8fdff8e4057916",
       "bg.overlay.4": "956b73526177f5297971628e454e71a0f06aeb30",
       "bg.overlay.5": "58f351ba949e54cdcd895279fa1835f1c4c9973c",
       "bg.overlay.7": "13f2146b7b11da2354745ae3d50df2973fb50458",
@@ -3561,7 +3560,8 @@
       "calendar.content.tertiary": "8a76636d205fd7df69ad9773d1a7ea4b1a7308d6",
       "calendar.content.additional": "f7cb3996003f8fcccc9f74eb2aee8493af687f48",
       "calendar.content.main": "462ef3dc0368a4a4ff37c620141a4e936f542756",
-      "tech.bg": "6dc2b719ab4e9e4d27e140b09edfef345e3f85bd"
+      "tech.bg": "6dc2b719ab4e9e4d27e140b09edfef345e3f85bd",
+      "?": "1b7edac41fd4a5ed48ff04159c8fdff8e4057916"
     }
   },
   {

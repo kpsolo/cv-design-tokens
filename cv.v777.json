@@ -1950,20 +1950,6 @@
         "type": "color",
         "description": "social icons bg in desktop header/ mob registration/gamepage left sidebar"
       },
-      "3": {
-        "value": "{text.content}",
-        "type": "color",
-        "$extensions": {
-          "studio.tokens": {
-            "modify": {
-              "type": "alpha",
-              "value": "0.08",
-              "space": "srgb"
-            }
-          }
-        },
-        "description": "for bullets bg in text, bg under number bullets in tournaments/lottery winners list, bg under prizes in prize tab in tournaments/lottery"
-      },
       "4": {
         "value": "rgba({base.dark}, 0.16)",
         "type": "color",
@@ -2350,6 +2336,20 @@
       },
       "description": "use for bg under social icons in mob menu - hover state"
     }
+  },
+  "?": {
+    "value": "{text.content}",
+    "type": "color",
+    "$extensions": {
+      "studio.tokens": {
+        "modify": {
+          "type": "alpha",
+          "value": "0.08",
+          "space": "srgb"
+        }
+      }
+    },
+    "description": "for bullets bg in text, bg under number bullets in tournaments/lottery winners list, bg under prizes in prize tab in tournaments/lottery, alphabet bg in terms"
   },
   "tech": {
     "bg": {
