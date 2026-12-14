@@ -1941,7 +1941,7 @@
     },
     "overlay": {
       "1": {
-        "value": "#054B74",
+        "value": "#0e4f75",
         "type": "color",
         "description": "for static table headet"
       },
