@@ -1950,6 +1950,20 @@
         "type": "color",
         "description": "social icons bg in desktop header/ mob registration/gamepage left sidebar"
       },
+      "3": {
+        "value": "#D8D8D8",
+        "type": "color",
+        "$extensions": {
+          "studio.tokens": {
+            "modify": {
+              "type": "lighten",
+              "value": "0.08",
+              "space": "lch"
+            }
+          }
+        },
+        "description": "social icons bg in desktop header/ mob registration/gamepage left sidebar"
+      },
       "4": {
         "value": "rgba({base.dark}, 0.16)",
         "type": "color",
