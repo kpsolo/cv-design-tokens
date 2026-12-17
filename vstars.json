@@ -1932,8 +1932,17 @@
         "description": "for static table headet"
       },
       "2": {
-        "value": "{bg.other.footer-app}",
+        "value": "#515EAC",
         "type": "color",
+        "$extensions": {
+          "studio.tokens": {
+            "modify": {
+              "type": "alpha",
+              "value": "0.5",
+              "space": "lch"
+            }
+          }
+        },
         "description": "social icons bg in desktop header/ mob registration/gamepage left sidebar"
       },
       "3": {
