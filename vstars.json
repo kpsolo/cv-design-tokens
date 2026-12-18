@@ -1946,13 +1946,13 @@
         "description": "social icons bg in desktop header/ mob registration/gamepage left sidebar"
       },
       "3": {
-        "value": "#515EAC",
+        "value": "#5f6c8c",
         "type": "color",
         "$extensions": {
           "studio.tokens": {
             "modify": {
               "type": "alpha",
-              "value": "0.5",
+              "value": "0.12",
               "space": "srgb"
             }
           }
